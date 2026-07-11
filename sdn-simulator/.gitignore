@@ -1,0 +1,25 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# FastAPI/Uvicorn local artifacts
+*.log
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.crt
+
+# Dependency and build artifacts
+node_modules/
+dist/
+
+# OS/editor artifacts
+.DS_Store
+.vscode/
+.idea/
